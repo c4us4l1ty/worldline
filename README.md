@@ -16,9 +16,23 @@ NOT use, modify, sub-license, or redistribute this code for any purpose without 
        BY C4US4L1TY                                                                 
 </pre>
 </div>
-A local-first, zero-knowledge execution terminal. The system plans (Stackelberg
-leader); you execute one non-negotiable directive at a time (follower). No
-emails, no accounts, no lists — a 12-word BIP-39 mnemonic is the only identity.
+## Welcome to Worldline!
+
+You've just landed in a brand-new tool called **Worldline**. Here's what that means in plain English:
+
+- **Local-first:** Everything runs on your own machine (or in the Tauri desktop app on Linux/macOS/Windows). No cloud, no remote server you have to manage.
+- **Zero-knowledge:** No emails, no accounts, no lists. A single 12-word BIP-39 mnemonic is your identity — like a strong passphrase. Every sync operation is encrypted end-to-end, so even the relay never sees your plaintext.
+- **One directive at a time:** The whole system is built around a single, non-negotiable command (called a *directive*). You type one thing, and the Master Architect figures out the goal, milestones, and plan. Think of it as a personal command center that handles the rest.
+- **No API keys needed:** Manual goal creation works with no API key at all. OpenAI-compatible adapters (OpenRouter, Google, bytez.com) are available if you want AI planning.
+
+In short: **Worldline is a simple, private command-line workspace that turns your one-line intent into real actions — offline, secure, and fully yours.**
+
+### Quick start for newcomers
+- Build the core once: `cargo test --workspace`
+- Launch the desktop shell: `cd crates/wl-app && cargo tauri dev` (browser mock at http://localhost:1420)
+- Run the blind relay locally: `./target/debug/wl-relay`
+
+That's all you need to get going!
 
 ## Architecture
 
